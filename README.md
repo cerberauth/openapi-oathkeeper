@@ -936,7 +936,7 @@ Here's an example of the same OpenAPI contract but in JSON format
 
 ### Command line documentation
 
-The documentation is available as markdown files in the [docs](./docs/openapi-oathkeeper.md) directory or by running `openapi-oathkeeper help`.
+The command reference is available in the [documentation](https://www.cerberauth.com/docs/open-source/openapi-oathkeeper/reference/openapi-oathkeeper/) or by running `openapi-oathkeeper help`.
 
 ## Telemetry
 
