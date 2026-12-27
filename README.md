@@ -936,7 +936,7 @@ Here's an example of the same OpenAPI contract but in JSON format
 
 ### Command line documentation
 
-The command reference is available in the [documentation](https://www.cerberauth.com/docs/open-source/openapi-oathkeeper/reference/openapi-oathkeeper/) or by running `openapi-oathkeeper help`.
+The command reference is available in the [documentation](https://www.cerberauth.com/docs/openapi-oathkeeper/reference/openapi-oathkeeper/) or by running `openapi-oathkeeper help`.
 
 ## Telemetry
 
@@ -946,7 +946,7 @@ The CLI collects anonymous usage data to help improve the tool: which command ra
 
 Please note that this tool is currently in beta stage and there may be limitations and bugs. Improvements and new features should come to make it more powerful and useful for developers. Any feedback or suggestions are greatly appreciated!
 
-You can find the milestones and future enhancements planned for this tool on the project's [GitHub milestones page]((https://github.com/cerberauth/openapi-oathkeeper/milestones)).
+You can find the milestones and future enhancements planned for this tool on the project's [GitHub milestones page](https://github.com/cerberauth/openapi-oathkeeper/milestones).
 
 ## Useful Links
 
