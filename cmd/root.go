@@ -45,7 +45,6 @@ func Execute(projectVersion, commit, date string) {
 	if err := telemetryx.Execute(c); err != nil {
 		_ = argvioShutdown(context.Background())
 
-		_, _ = os.Stderr.WriteString(err.Error() + "\n")
 		// nolint: gocritic // false positive
 		os.Exit(1)
 	}

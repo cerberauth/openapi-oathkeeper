@@ -4,6 +4,7 @@ import (
 	"bytes"
 	"context"
 	"encoding/json"
+	"errors"
 	"net/url"
 	"os"
 	fpath "path/filepath"
@@ -85,7 +86,10 @@ func NewGenerateCmd() (generateCmd *cobra.Command) {
 	generateCmd = &cobra.Command{
 		Use:   "generate",
 		Short: "Generate Ory Oathkeeper rules from an OpenAPI 3 to file or Std output",
-		Run: func(cmd *cobra.Command, args []string) {
+		RunE: func(cmd *cobra.Command, args []string) error {
+			if filepath == "" && fileurl == "" {
+				return telemetryx.Classified(errors.New("one of --file or --url is required"), argvio.ErrorCategoryUser, "missing-openapi-input")
+			}
 
 			ctx := cmd.Context()
 			var cfg *config.Config
@@ -169,11 +173,12 @@ func NewGenerateCmd() (generateCmd *cobra.Command) {
 				if err = fsx.WriteFile(fpath.Clean(outputpath), outputBuf.Bytes(), 0600); err != nil {
 					telemetryx.Fatal(cmd, err)
 				}
-				return
+				return nil
 			}
 
 			// nolint:errcheck
 			os.Stdout.Write(outputBuf.Bytes())
+			return nil
 		},
 	}
 
